@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison des Livres</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Maison des Livres</h1>
+
+        <nav>
+            <a href="/">Início</a>
+            <a href="#">Biblioteca</a>
+            <a href="/minha-estante">Minha Estante</a>
+            <a href="/login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <h2>Bem-vindo à Maison des Livres</h2>
+            <p>
+                Installez-vous confortablement, prenez votre café
+                et commencez une nouvelle histoire.
+            </p>
+        </section>
+
+        <section class="pesquisa">
+            <h2>Encontre sua próxima história</h2>
+
+            <input
+                type="search"
+                id="campoPesquisa"
+                placeholder="Pesquise por título ou autor"
+            >
+
+            <button type="button" id="botaoPesquisa">Pesquisar</button>
+            <button type="button" id="limparPesquisa">Mostrar todos</button>
+        </section>
+
+        <section class="biblioteca">
+            <h2>Explore nossa biblioteca</h2>
+
+            <div class="generos">
+                <button data-genero="romance">Romance</button>
+                <button data-genero="suspense">Suspense</button>
+                <button data-genero="fantasia">Fantasia</button>
+                <button data-genero="terror">Terror</button>
+                <button data-genero="bookTok">Booktok</button>
+                <button data-genero="autoajuda">Auto Ajuda</button>
+            </div>
+        </section>
+
+        <section class="destaques">
+            <h2>Em destaque na nossa estante</h2>
+
+            <p>
+                "Descubra histórias selecionadas especialmente
+                para despertar sua imaginação."
+            </p>
+
+            <div class="livros-container">
+
+                <p id="mensagemPesquisa" style="display: none;">
+                    Nenhum livro encontrado.
+                    Que tal explorar outros títulos?
+                </p>
+
+                <div class="livro-card" data-titulo="A Hipótese do Amor" data-autor="Ali Hazelwood" data-genero="romance bookTok">
+                    <img src="/imgs/hipotese-do-amor.jpg" alt="Capa do livro A Hipótese do Amor">
+                    <h3>A Hipótese do Amor</h3>
+                    <p class="autor">Ali Hazelwood</p>
+                    <p class="sinopse">Um namoro de mentira entre Olive e Adam acaba se transformando em algo muito mais verdadeiro do que imaginavam.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="O Acordo" data-autor="Elle Kennedy" data-genero="romance bookTok">
+                    <img src="/imgs/O Acordo.jpg" alt="Capa do livro O Acordo">
+                    <h3>O Acordo</h3>
+                    <p class="autor">Elle Kennedy</p>
+                    <p class="sinopse">Um acordo entre Hannah e Garrett aproxima duas pessoas diferentes e desperta sentimentos inesperados.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="A Seleção" data-autor="Kiera Cass" data-genero="romance">
+                    <img src="/imgs/A Seleção.jpg" alt="Capa do livro A Seleção">
+                    <h3>A Seleção</h3>
+                    <p class="autor">Kiera Cass</p>
+                    <p class="sinopse">America é escolhida para disputar o coração do príncipe Maxon, mas seus sentimentos podem mudar seu destino.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Até o Verão Terminar" data-autor="Colleen Hoover" data-genero="romance">
+                    <img src="/imgs/Até o Verão Terminar.jpg" alt="Capa do livro Até o Verão Terminar">
+                    <h3>Até o Verão Terminar</h3>
+                    <p class="autor">Colleen Hoover</p>
+                    <p class="sinopse">Beyah conhece Samson e descobre que algumas pessoas podem mudar completamente nossos planos.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Melhor do que nos Filmes" data-autor="Lynn Painter" data-genero="romance">
+                    <img src="/imgs/Melhor-do-que-nos-Filmes.jpg" alt="Capa do livro Melhor do que nos Filmes">
+                    <h3>Melhor do que nos Filmes</h3>
+                    <p class="autor">Lynn Painter</p>
+                    <p class="sinopse">Liz faz um acordo com seu vizinho Wes para conquistar seu crush, mas acaba descobrindo que o amor pode surpreender.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Mil Vezes Amor" data-autor="Lynn Painter" data-genero="romance">
+                    <img src="/imgs/Mil-vezes-Amor.jpg" alt="Capa do livro Mil Vezes Amor">
+                    <h3>Mil Vezes Amor</h3>
+                    <p class="autor">Lynn Painter</p>
+                    <p class="sinopse">Emilie vive repetindo o mesmo Dia dos Namorados e precisa descobrir como quebrar esse ciclo.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Novembro, 9" data-autor="Colleen Hoover" data-genero="romance">
+                    <img src="/imgs/Novembro 9.jpg" alt="Capa do livro Novembro, 9">
+                    <h3>Novembro, 9</h3>
+                    <p class="autor">Colleen Hoover</p>
+                    <p class="sinopse">Fallon e Ben se encontram uma vez por ano, mas segredos podem mudar tudo o que acreditam sentir.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Todas as Suas (Im)Perfeições" data-autor="Colleen Hoover" data-genero="romance">
+                    <img src="/imgs/Todas as suas (im)perfeições.jpg" alt="Capa do livro Todas as Suas (Im)Perfeições">
+                    <h3>Todas as Suas (Im)Perfeições</h3>
+                    <p class="autor">Colleen Hoover</p>
+                    <p class="sinopse">Quinn e Graham enfrentam desafios que colocam à prova o amor e o relacionamento que construíram.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="A Empregada" data-autor="Freida McFadden" data-genero="suspense">
+                    <img src="/imgs/A Empregada.jpg" alt="Capa do livro A Empregada">
+                    <h3>A Empregada</h3>
+                    <p class="autor">Freida McFadden</p>
+                    <p class="sinopse">Millie consegue um emprego na casa dos Winchester, mas logo percebe que aquela família esconde segredos perigosos.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="A Inquilina" data-autor="Freida McFadden" data-genero="suspense">
+                    <img src="/imgs/A Inquilina.jpg" alt="Capa do livro A Inquilina">
+                    <h3>A Inquilina</h3>
+                    <p class="autor">Freida McFadden</p>
+                    <p class="sinopse">Blake acredita ter encontrado a inquilina perfeita, mas sua presença transforma sua vida em um pesadelo.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="O Namorado" data-autor="Freida McFadden" data-genero="suspense">
+                    <img src="/imgs/O Namorado.jpg" alt="Capa do livro O Namorado">
+                    <h3>O Namorado</h3>
+                    <p class="autor">Freida McFadden</p>
+                    <p class="sinopse">Sydney acredita ter encontrado o homem perfeito, mas acontecimentos misteriosos fazem com que questione suas escolhas.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Verity" data-autor="Colleen Hoover" data-genero="suspense bookTok">
+                    <img src="/imgs/Verity.jpg" alt="Capa do livro Verity">
+                    <h3>Verity</h3>
+                    <p class="autor">Colleen Hoover</p>
+                    <p class="sinopse">Lowen encontra manuscritos perturbadores que revelam segredos capazes de mudar tudo.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Outsider" data-autor="Stephen King" data-genero="suspense">
+                    <img src="/imgs/Outsider.jpg" alt="Capa do livro O Outsider">
+                    <h3>Outsider</h3>
+                    <p class="autor">Stephen King</p>
+                    <p class="sinopse">Um crime abala uma pequena cidade, mas as evidências apontam para algo impossível de explicar.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="A Rainha Vermelha" data-autor="Victoria Aveyard" data-genero="fantasia">
+                    <img src="/imgs/A Rainha Vermelha.jpg" alt="Capa do livro A Rainha Vermelha">
+                    <h3>A Rainha Vermelha</h3>
+                    <p class="autor">Victoria Aveyard</p>
+                    <p class="sinopse">Em um mundo dividido pela cor do sangue, Mare descobre um poder extraordinário que pode mudar dois reinos.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="O Príncipe Cruel" data-autor="Holly Black" data-genero="fantasia bookTok">
+                    <img src="/imgs/O Príncipe Cruel.jpg" alt="Capa do livro O Príncipe Cruel">
+                    <h3>O Príncipe Cruel</h3>
+                    <p class="autor">Holly Black</p>
+                    <p class="sinopse">Em um mundo mágico, Jude enfrenta intrigas e rivalidades para conquistar seu lugar na corte das fadas.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Corte de Espinhos e Rosas" data-autor="Sarah J. Maas" data-genero="fantasia bookTok">
+                    <img src="/imgs/Corte de Espinhos e Rosas.jpg" alt="Capa do livro Corte de Espinhos e Rosas">
+                    <h3>Corte de Espinhos e Rosas</h3>
+                    <p class="autor">Sarah J. Maas</p>
+                    <p class="sinopse">Após matar uma criatura feérica, Feyre é levada a uma terra mágica cheia de segredos e perigos.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Quarta Asa" data-autor="Rebecca Yarros" data-genero="fantasia bookTok">
+                    <img src="/imgs/Quarta Asa.jpg" alt="Capa do livro Quarta Asa">
+                    <h3>Quarta Asa</h3>
+                    <p class="autor">Rebecca Yarros</p>
+                    <p class="sinopse">Em uma academia militar de dragões, Violet precisa superar desafios e enfrentar perigos inesperados.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Era Uma Vez um Coração Partido" data-autor="Stephanie Garber" data-genero="fantasia">
+                    <img src="/imgs/Era uma vez um coração partido.jpg" alt="Capa do livro Era Uma Vez um Coração Partido">
+                    <h3>Era Uma Vez um Coração Partido</h3>
+                    <p class="autor">Stephanie Garber</p>
+                    <p class="sinopse">Evangelina faz um acordo com um príncipe misterioso e embarca em uma jornada de magia e segredos.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="A Coisa (It)" data-autor="Stephen King" data-genero="terror">
+                    <img src="/imgs/A Coisa.jpg" alt="Capa do livro A Coisa">
+                    <h3>A Coisa (It)</h3>
+                    <p class="autor">Stephen King</p>
+                    <p class="sinopse">Um grupo de amigos enfrenta uma presença assustadora que retorna à cidade a cada 27 anos.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Hábitos Atômicos" data-autor="James Clear" data-genero="autoajuda">
+                    <img src="/imgs/Hábitos Atômicos.jpg" alt="Capa do livro A Hábitos Atômicos">
+                    <h3>Hábitos Atômicos</h3>
+                    <p class="autor">James Clear</p>
+                    <p class="sinopse">Uma abordagem prática sobre como pequenas mudanças diárias podem transformar hábitos, melhorar sua rotina e ajudar você a alcançar grandes resultados ao longo do tempo.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                
+                <div class="livro-card" data-titulo="Talvez Você Deva Conversar com Alguém" data-autor="Lori Gottlieb" data-genero="autoajuda">
+                    <img src="/imgs/Talvez Você Deva Conversar com Alguém.jpg" alt="Capa do livro Talvez Você Deva Conversar com Alguém">
+                    <h3>Talvez Você Deva Conversar com Alguém</h3>
+                    <p class="Lori Gottlieb">Lori Gottlieb</p>
+                    <p class="sinopse">Uma terapeuta que ajuda seus pacientes a enfrentarem seus desafios pessoais acaba descobrindo que também precisa de ajuda. Uma história sobre autoconhecimento, emoções e as complexidades das relações humanas.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="O Milagre da Manhã" data-autor="Hal Elrod" data-genero="autoajuda">
+                    <img src="/imgs/O Milagre da Manhã.jpg" alt="Capa do livro O Milagre da Manhã">
+                    <h3>O Milagre da Manhã</h3>
+                    <p class="Hal Elrod">Hal Elrod</p>
+                    <p class="sinopse">Um método para transformar sua rotina matinal por meio de pequenos hábitos diários, buscando desenvolver disciplina, produtividade e uma vida mais equilibrada.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+                <div class="livro-card" data-titulo="Essencialismo" data-autor="Greg McKeown" data-genero="autoajuda">
+                    <img src="/imgs/Essencialismo.jpg" alt="Capa do livro Essencialismo">
+                    <h3>Essencialismo</h3>
+                    <p class="Greg McKeown">Greg McKeown</p>
+                    <p class="sinopse">Uma reflexão sobre como identificar o que realmente importa, eliminar distrações e concentrar seu tempo e energia nas atividades que fazem diferença na sua vida.</p>
+                    <button>Conhecer livro</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Maison des Livres © 2026</p>
+    </footer>
+
+    <script th:src="@{/js/pesquisa.js}"></script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #DCE6F5;
+    font-family: Georgia, serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario-cadastro {
+    background-color: #FFFFFF;
+    width: 385px;
+    padding: 30px 38px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.formulario-cadastro h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+    color: #3C1213;
+    margin-bottom: 20px;
+}
+
+.formulario-cadastro h2 {
+    color: #793D35;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.formulario-cadastro p {
+    color: #704B38;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.formulario-cadastro form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario-cadastro label {
+    text-align: center;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.formulario-cadastro input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D5D0C5;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.formulario-cadastro input:focus {
+    border-color: #9DAED7;
+}
+
+.formulario-cadastro button {
+    width: 110px;
+    align-self: center;
+    margin-top: 12px;
+    padding: 11px;
+    background-color: #3C1213;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario-cadastro button:hover {
+    background-color: #9DAED7;
+    color: #3C1213;
+}
+
+.formulario-cadastro a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #0000AA;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.formulario-cadastro a:hover {
+    color: #793D35;
+    text-decoration: underline;
+}
+
+#mensagem {
+    font-size: 14px;
+    margin-top: 12px;
+}
