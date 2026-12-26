@@ -41,6 +41,16 @@ A aplicação está sendo desenvolvida como projeto de portfólio, com foco no a
 
 O projeto possui uma identidade visual inspirada em bibliotecas tradicionais, com tons de vinho, marrom, azul suave e creme, buscando transmitir uma atmosfera acolhedora e literária.
 
+## 🖥️ Demonstração do projeto
+
+### Apresentação da página inicial
+
+![Maison des Livres - Apresentação](./home.png)
+
+### Catálogo de livros
+
+![Maison des Livres - Catálogo](./home%20%282%29.png)
+
 ## ⚙️ Como executar o projeto
 
 1. Clone este repositório:
