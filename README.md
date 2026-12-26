@@ -55,6 +55,10 @@ O projeto possui uma identidade visual inspirada em bibliotecas tradicionais, co
 
 ![Maison des Livres - Tela de login](./login.png)
 
+### Tela de cadastro
+
+![Maison des Livres - Tela de cadastro](./cadastro.png)
+
 ## ⚙️ Como executar o projeto
 
 1. Clone este repositório:
