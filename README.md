@@ -1,3 +1,5 @@
+![Maison des Livres - Banner](./banner.png)
+
 # 📚 Maison des Livres
 
 Uma experiência literária para organizar sua biblioteca e descobrir novas histórias.
