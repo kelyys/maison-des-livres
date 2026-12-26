@@ -22,7 +22,9 @@ O **Maison des Livres** é uma aplicação web desenvolvida com o objetivo de of
 
 Inspirado no universo literário, o projeto busca proporcionar uma experiência agradável e intuitiva, reunindo tecnologia e literatura em um só lugar.
 
-A aplicação está sendo desenvolvida como projeto de portfólio, com foco no aprendizado e na aplicação prática de tecnologias voltadas ao desenvolvimento web.
+A proposta é evoluir a aplicação para oferecer recursos de organização de leituras, interação entre leitores e descoberta de novas obras.
+
+O projeto está sendo desenvolvido como parte de um portfólio, com foco no aprendizado e na aplicação prática de tecnologias voltadas ao desenvolvimento web.
 
 ## 🚀 Funcionalidades
 
@@ -34,7 +36,7 @@ A aplicação está sendo desenvolvida como projeto de portfólio, com foco no a
 - [ ] Organização da biblioteca pessoal.
 - [ ] Funcionalidades de comunidade literária.
 
-## 🛠️ Tecnologias utilizadas
+## 💻 Stack tecnológica
 
 **Back-end**
 - Java 21
@@ -53,7 +55,9 @@ A aplicação está sendo desenvolvida como projeto de portfólio, com foco no a
 
 ## 🎨 Identidade visual
 
-O projeto possui uma identidade visual inspirada em bibliotecas tradicionais, com tons de vinho, marrom, azul suave e creme, buscando transmitir uma atmosfera acolhedora e literária.
+O projeto possui uma identidade visual inspirada em bibliotecas tradicionais, utilizando uma paleta de cores composta por vinho, marrom, azul suave e creme.
+
+A proposta visual busca transmitir uma atmosfera acolhedora, elegante e literária, proporcionando uma experiência agradável aos leitores.
 
 ## 🖥️ Demonstração do projeto
 
@@ -75,27 +79,31 @@ O projeto possui uma identidade visual inspirada em bibliotecas tradicionais, co
 
 ## ⚙️ Como executar o projeto
 
-1. Clone este repositório:
+**1. Clone este repositório:**
 
 ```bash
 git clone https://github.com/kelyys/maison-des-livres.git
 ```
 
-2. Entre na pasta do projeto:
+**2. Entre na pasta do projeto:**
 
 ```bash
 cd maison-des-livres
 ```
 
-3. Configure o banco de dados MySQL e as credenciais de acesso no arquivo `application.properties`.
+**3. Configure o banco de dados MySQL:**
 
-4. Execute a aplicação pelo Maven Wrapper:
+Crie o banco de dados `maison_des_livres` e configure as credenciais de acesso no arquivo `application.properties`.
 
-```bash
+**4. Execute a aplicação pelo Maven Wrapper:**
+
+No Windows PowerShell:
+
+```powershell
 .\mvnw.cmd spring-boot:run
 ```
 
-5. Acesse no navegador:
+**5. Acesse a aplicação no navegador:**
 
 ```text
 http://localhost:8080
@@ -103,9 +111,9 @@ http://localhost:8080
 
 ## 📌 Status do projeto
 
-Em desenvolvimento.
+**Em desenvolvimento.**
 
-Novas funcionalidades e melhorias estão sendo implementadas gradualmente.
+Novas funcionalidades, melhorias visuais e recursos estão sendo implementados gradualmente.
 
 ---
 
